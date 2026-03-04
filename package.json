@@ -1,0 +1,13 @@
+{
+  "name": "sapps-gui-ui",
+  "private": true,
+  "scripts": {
+    "css:build": "tailwindcss -i ./tailwind.css -o ./assets/main.css",
+    "css:watch": "tailwindcss -i ./tailwind.css -o ./assets/main.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "daisyui": "^5.1.12",
+    "tailwindcss": "^4.1.12"
+  }
+}
